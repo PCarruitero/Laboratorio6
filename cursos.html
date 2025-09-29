@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos</title>
+</head>
+<body>
+    <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="lenguajes.html">Lenguajes</a></li>
+                <li><a href="validacion.html">Validación</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+            </ul>
+        </nav>
+    <main>
+        <form id="form-cursos" action="#" method="post">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+            <br>
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" required placeholder="Tu apellido">
+            <br>
+            <label for="dni">Documento de identidad</label>
+            <input type="text" id="dni" name="dni" required placeholder="DNI / Pasaporte">
+            <br>
+            <label for="emailCurso">Correo electrónico</label>
+            <input type="email" id="emailCurso" name="emailCurso" required placeholder="tunombre@ejemplo.com">
+            <br>
+            <label for="curso">Selecciona el curso</label>
+            <select id="curso" name="curso" required>
+                <option value="">-- Elige una opción --</option>
+                <option value="frontend">Frontend básico</option>
+                <option value="backend">Backend con Node</option>
+                <option value="python">Python para ciencia de datos</option>
+            </select>
+            <br>
+            <label for="modalidad">Modalidad:</label>
+            <select id="modalidad" name="modalidad" required>
+                <option value="">Selecciona una modalidad</option>
+                <option value="presencial">Presencial</option>
+                <option value="virtual">Virtual</option>
+            </select>
+            <br>
+            <label for="horarios">Horarios disponibles:</label>
+            <select id="horarios" name="horarios" multiple size="3">
+                <option value="manana">Mañana</option>
+                <option value="tarde">Tarde</option>
+                <option value="noche">Noche</option>
+            </select>  
+            <br> 
+            <label for="comentarios">Comentarios adicionales</label>
+            <textarea id="comentarios" name="comentarios" rows="4" placeholder="Escribe aquí tus observaciones..."></textarea>
+            <div class="botones">
+                <button type="submit">Enviar</button>
+            </div>
+        </main>
+</body>
+</html>
